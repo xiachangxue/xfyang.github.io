@@ -9,7 +9,7 @@ params:
   titleEn: 'Associate Professor'
   institution: '广州大学 · 电子与通信工程学院'
   institutionEn: 'Guangzhou University · School of Electronic and Communication Engineering'
-  email: 'xiaofei.hitsz@gmail.com'
+  email: 'xiaofeiyang@gzhu.edu.cn'
   avatar: '/images/avatar.png'
   # 真实 Google Scholar 主页（自动同步数据源）
   googleScholar: 'https://scholar.google.com/citations?user=zP4TaoYAAAAJ&hl=zh-CN'
@@ -43,7 +43,7 @@ params:
     text: >
       我是广州大学电子与通信工程学院的副教授，主要研究方向为人工智能、高光谱遥感图像处理、医学影像分析。
       在 IEEE TGRS、IEEE TCSVT、Remote Sensing 等国际权威期刊发表论文 40 余篇，
-      Google Scholar 总被引 2732 次，h 指数 24，i10 指数 42。主持国家自然科学基金青年项目、广东省青年拔尖人才计划等项目。
+      Google Scholar 总被引 2732 次，h 指数 24，i10 指数 42。主持国家自然科学基金青年项目等科研项目。
     textEn: >
       I am an Associate Professor at the School of Electronic and Communication Engineering, Guangzhou University.
       My research interests include artificial intelligence, hyperspectral remote sensing image processing, and medical image analysis.
@@ -79,13 +79,6 @@ params:
       major: '信息与通信工程'
       majorEn: 'Information and Communication Engineering'
       period: '2013 - 2015'
-    - school: '绥化学院'
-      schoolEn: 'Suihua University'
-      degree: '本科'
-      degreeEn: 'B.S.'
-      major: '电子信息工程'
-      majorEn: 'Electronic Information Engineering'
-      period: '2009 - 2013'
 
   career:
     - position: '副教授'
@@ -201,22 +194,6 @@ params:
       descEn: 'Intelligent interpretation of hyperspectral remote sensing images.'
       status: '在研'
       statusEn: 'Ongoing'
-    - title: '广东省青年拔尖人才计划'
-      titleEn: 'Guangdong Youth Talent Program'
-      type: '省级人才计划 · 主持'
-      typeEn: 'Provincial Talent · PI'
-      desc: '围绕人工智能与图像处理开展前沿探索，为遥感影像装上「最强大脑」。'
-      descEn: 'Frontier exploration in AI and image processing for remote sensing.'
-      status: '在研'
-      statusEn: 'Ongoing'
-    - title: '澳门大学合作研究'
-      titleEn: 'University of Macau Collaboration'
-      type: '国际合作 · 参与'
-      typeEn: 'International Collaboration'
-      desc: '博士后期间参与高光谱图像分析与模式识别研究，与澳门大学智慧城市实验室深度协作。'
-      descEn: 'Postdoc collaboration on hyperspectral analysis at University of Macau.'
-      status: '已完成'
-      statusEn: 'Completed'
     - title: '欢迎加入课题组'
       titleEn: 'Join Our Group'
       type: '招生与合作 · 长期有效'
