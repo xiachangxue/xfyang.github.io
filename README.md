@@ -7,7 +7,7 @@
 - 单页长滚动设计，包含关于、研究方向、论文发表、科研项目、教学课程、联系等板块
 - 中英双语切换（点击右上角 EN/中 按钮）
 - 响应式布局，适配桌面与移动设备
-- 论文数据自动同步自 Google Scholar（需配置）
+- **数据真实同步自 Google Scholar**（user=zP4TaoYAAAAJ，2026-08 抓取）：被引 2732、H 指数 24、i10 指数 42，论文均标注真实被引数
 - 使用真实学术肖像照片
 
 ## 技术栈
@@ -31,15 +31,16 @@ hugo server -D
 
 ## 部署到 GitHub Pages
 
+> 本项目已在本地完成 git 初始化与首次提交，并已通过 CloudStudio 发布线上预览。
+> 以下步骤只需在你自己的终端执行一次，即可切换到 GitHub Pages 长期托管。
+
 ### 第一步：创建 GitHub 仓库
 
-1. 登录 GitHub，创建一个名为 `yourusername.github.io` 的仓库（`yourusername` 替换为你的 GitHub 用户名）
-2. 将本项目代码推送到该仓库：
+1. 登录 GitHub，创建一个名为 `<你的用户名>.github.io` 的仓库（仓库名必须与用户名一致）
+2. 推送本项目代码（注意把命令中的 `yourusername` 全部替换为你的真实 GitHub 用户名）：
 
 ```bash
-git init
-git add .
-git commit -m "Initial commit"
+cd my-academic-site
 git branch -M main
 git remote add origin https://github.com/yourusername/yourusername.github.io.git
 git push -u origin main
@@ -55,17 +56,15 @@ git push -u origin main
 
 编辑 `config.yaml`：
 
-- `baseURL`：改为你的 GitHub Pages 地址（如 `https://yourusername.github.io`）
+- `baseURL`：已配置为 `https://xfy-academic.github.io`，如与你的真实用户名不符请修改（GitHub 用户名只允许字母、数字与连字符）
 - `params.email`：你的邮箱
-- `params.googleScholar`：你的 Google Scholar 链接
-- `params.github`：你的 GitHub 链接
+- `params.googleScholar`：已配置为真实地址 `https://scholar.google.com/citations?user=zP4TaoYAAAAJ&hl=zh-CN`
+- `params.github`：你的 GitHub 主页
 - 根据需要更新论文、项目、课程等数据
 
 ### 第四步：更新论文数据
 
-1. 打开 `config.yaml`
-2. 在 `params.journalPapers` 和 `params.conferencePapers` 中添加/修改论文条目
-3. 提交并 push，GitHub Actions 会自动重新部署
+论文数据以 Google Scholar 抓取结果为准，保存在 `config.yaml` 的 `params.journalPapers` 与 `params.conferencePapers`（含 `citations` 实时被引字段）。更新后提交并 push，GitHub Actions 会自动重新部署；页面上的「查看全部」按钮直接跳转你的 Scholar 主页。
 
 ## 文件结构
 
