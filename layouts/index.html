@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ .Site.Title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">&#9883;</span>
+        <span class="logo-text" data-zh="杨小飞" data-en="Xiaofei Yang">杨小飞</span>
+      </a>
+      <nav class="main-nav">
+        {{ range .Site.Params.nav }}
+        <a href="{{ .href }}" class="nav-link">
+          <span data-zh="{{ .label }}" data-en="{{ .labelEn }}">{{ .label }}</span>
+        </a>
+        {{ end }}
+      </nav>
+      <div class="header-actions">
+        <button class="lang-toggle" id="langToggle" onclick="toggleLang()">
+          <span id="langLabel">EN</span>
+        </button>
+        <a href="{{ .Site.Params.github }}" class="btn-gh" target="_blank" title="GitHub">GitHub</a>
+        <a href="{{ .Site.Params.googleScholar }}" class="btn-scholar" target="_blank">
+          <span class="scholar-dot"></span>
+          <span data-zh="Google Scholar" data-en="Google Scholar">Google Scholar</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span data-zh="广州大学 · 电子与通信工程学院" data-en="Guangzhou University · ECE">广州大学 · 电子与通信工程学院</span>
+        </div>
+        <h1 class="hero-name" data-zh="{{ .Site.Params.name }}" data-en="{{ .Site.Params.nameEn }}">{{ .Site.Params.name }}</h1>
+        <p class="hero-name-en">{{ .Site.Params.nameEn }}, Ph.D.</p>
+        <p class="hero-title" data-zh="{{ .Site.Params.title }} | {{ .Site.Params.institution }}" data-en="{{ .Site.Params.titleEn }} | {{ .Site.Params.institutionEn }}">{{ .Site.Params.title }} | {{ .Site.Params.institution }}</p>
+        <p class="hero-desc" data-zh="{{ .Site.Params.description }}" data-en="{{ .Site.Params.descriptionEn }}">{{ .Site.Params.description }}</p>
+        <div class="hero-tags">
+          <span class="tag">AI</span>
+          <span class="tag" data-zh="高光谱" data-en="Hyperspectral">高光谱</span>
+          <span class="tag" data-zh="遥感" data-en="Remote Sensing">遥感</span>
+          <span class="tag" data-zh="医学影像" data-en="Medical Imaging">医学影像</span>
+        </div>
+        <div class="hero-stats">
+          {{ range .Site.Params.stats }}
+          <div class="stat-item">
+            <span class="stat-value">{{ .value }}</span>
+            <span class="stat-label" data-zh="{{ .label }}" data-en="{{ .labelEn }}">{{ .label }}</span>
+          </div>
+          {{ end }}
+        </div>
+        <div class="hero-actions">
+          <a href="#publications" class="btn-primary" data-zh="查看论文 →" data-en="View Papers →">查看论文 →</a>
+          <a href="#contact" class="btn-secondary" data-zh="联系我" data-en="Contact Me">联系我</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="card-photo">
+          <img src="{{ .Site.Params.avatar | relURL }}" alt="{{ .Site.Params.name }}">
+        </div>
+        <div class="card-info">
+          <p class="card-name">{{ .Site.Params.name }}</p>
+          <p class="card-title" data-zh="{{ .Site.Params.title }}" data-en="{{ .Site.Params.titleEn }}">{{ .Site.Params.title }}</p>
+          <p class="card-inst" data-zh="{{ .Site.Params.institution }}" data-en="{{ .Site.Params.institutionEn }}">{{ .Site.Params.institution }}</p>
+        </div>
+        <div class="card-sync">
+          <span class="sync-dot"></span>
+          <span data-zh="论文自动同步自 Google Scholar" data-en="Auto-synced from Google Scholar">论文自动同步自 Google Scholar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section section-light" id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <h2 class="section-title" data-zh="关于我" data-en="About Me">关于我</h2>
+          <span class="section-en">ABOUT ME</span>
+        </div>
+        <p class="section-note" data-zh="「让每一束电磁波，都被算法温柔以待」" data-en='Let every electromagnetic wave be gently treated by algorithms.'>「让每一束电磁波，都被算法温柔以待」</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-left">
+          <p class="about-text" data-zh="{{ .Site.Params.about.text }}" data-en="{{ .Site.Params.about.textEn }}">{{ .Site.Params.about.text }}</p>
+          <div class="honors-card">
+            <h3 data-zh="荣誉与资质" data-en="Honors & Awards">荣誉与资质</h3>
+            <div class="honors-list">
+              {{ range .Site.Params.honors }}
+              <div class="honor-item">
+                <span class="honor-dot"></span>
+                <div>
+                  <p class="honor-title" data-zh="{{ .title }}" data-en="{{ .titleEn }}">{{ .title }}</p>
+                  <p class="honor-year">{{ .year }}</p>
+                </div>
+              </div>
+              {{ end }}
+            </div>
+          </div>
+        </div>
+        <div class="about-right">
+          <div class="timeline-card">
+            <h3 data-zh="教育经历" data-en="Education">教育经历</h3>
+            <div class="timeline">
+              {{ range .Site.Params.education }}
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <p class="timeline-school" data-zh="{{ .school }}" data-en="{{ .schoolEn }}">{{ .school }}</p>
+                  <p class="timeline-degree" data-zh="{{ .degree }} · {{ .major }}" data-en="{{ .degreeEn }} · {{ .majorEn }}">{{ .degree }} · {{ .major }}</p>
+                  <p class="timeline-period">{{ .period }}</p>
+                </div>
+              </div>
+              {{ end }}
+            </div>
+          </div>
+          <div class="timeline-card">
+            <h3 data-zh="职业经历" data-en="Career">职业经历</h3>
+            <div class="timeline">
+              {{ range .Site.Params.career }}
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <p class="timeline-school" data-zh="{{ .position }}" data-en="{{ .positionEn }}">{{ .position }}</p>
+                  <p class="timeline-degree" data-zh="{{ .org }}" data-en="{{ .orgEn }}">{{ .org }}</p>
+                  <p class="timeline-period" data-zh="{{ .period }}" data-en="{{ .periodEn }}">{{ .period }}</p>
+                </div>
+              </div>
+              {{ end }}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section class="section section-light-alt" id="research">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <h2 class="section-title" data-zh="研究方向" data-en="Research">研究方向</h2>
+          <span class="section-en">RESEARCH AREAS</span>
+        </div>
+        <p class="section-note" data-zh="「用算法理解世界，让智能触手可及」" data-en='Understanding the world with algorithms.'>「用算法理解世界，让智能触手可及」</p>
+      </div>
+      <div class="research-grid">
+        {{ range .Site.Params.researchAreas }}
+        <div class="research-card">
+          <div class="research-icon">{{ if eq .icon "spectrum" }}&#127752;{{ else if eq .icon "satellite" }}&#128752;{{ else if eq .icon "brain" }}&#129504;{{ else }}&#128161;{{ end }}</div>
+          <h3 class="research-title" data-zh="{{ .title }}" data-en="{{ .titleEn }}">{{ .title }}</h3>
+          <p class="research-desc" data-zh="{{ .desc }}" data-en="{{ .descEn }}">{{ .desc }}</p>
+          <div class="research-tags">
+            {{ range .tags }}<span class="r-tag">{{ . }}</span>{{ end }}
+          </div>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section class="section section-dark" id="publications">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <h2 class="section-title" data-zh="论文发表" data-en="Publications">论文发表</h2>
+          <span class="section-en" style="color: #E8C97A;">PUBLICATIONS</span>
+        </div>
+        <p class="section-note" data-zh="「已同步 Google Scholar · 每 24 小时自动更新」" data-en='Synced with Google Scholar · Auto-updated daily'>「已同步 Google Scholar · 每 24 小时自动更新」</p>
+      </div>
+      <div class="pub-sync-badge">
+        <span class="sync-dot"></span>
+        <span data-zh="已同步 Google Scholar" data-en="Synced with Google Scholar">已同步 Google Scholar</span>
+      </div>
+
+      <h3 class="pub-section-title" data-zh="期刊论文" data-en="Journal Papers">期刊论文</h3>
+      <div class="pub-list">
+        {{ range .Site.Params.journalPapers }}
+        <div class="pub-item {{ if .highlight }}pub-highlight{{ end }}">
+          <div class="pub-main">
+            <h4 class="pub-title">{{ .title }}</h4>
+            <p class="pub-meta">{{ .authors }} · {{ .journal }} · {{ .year }}</p>
+          </div>
+          <div class="pub-side">
+            {{ if .highlight }}<span class="pub-badge" data-zh="代表作" data-en="Featured">代表作</span>{{ end }}
+            {{ if .citations }}<span class="pub-cited" data-zh="被引 {{ .citations }}" data-en="{{ .citations }} citations">被引 {{ .citations }}</span>{{ end }}
+          </div>
+        </div>
+        {{ end }}
+      </div>
+      <a href="{{ .Site.Params.googleScholar }}" class="pub-viewall" target="_blank" data-zh="在 Google Scholar 查看全部期刊论文 →" data-en="View all journal papers on Google Scholar →">在 Google Scholar 查看全部期刊论文 →</a>
+
+      <h3 class="pub-section-title" data-zh="会议论文" data-en="Conference Papers">会议论文</h3>
+      <div class="pub-list">
+        {{ range .Site.Params.conferencePapers }}
+        <div class="pub-item {{ if .highlight }}pub-highlight{{ end }}">
+          <div class="pub-main">
+            <h4 class="pub-title">{{ .title }}</h4>
+            <p class="pub-meta">{{ .authors }} · {{ .conference }} · {{ .year }}</p>
+          </div>
+          <div class="pub-side">
+            {{ if .highlight }}<span class="pub-badge" data-zh="代表作" data-en="Featured">代表作</span>{{ end }}
+            {{ if .citations }}<span class="pub-cited" data-zh="被引 {{ .citations }}" data-en="{{ .citations }} citations">被引 {{ .citations }}</span>{{ end }}
+          </div>
+        </div>
+        {{ end }}
+      </div>
+      <a href="{{ .Site.Params.googleScholar }}" class="pub-viewall" target="_blank" data-zh="在 Google Scholar 查看全部会议论文 →" data-en="View all conference papers on Google Scholar →">在 Google Scholar 查看全部会议论文 →</a>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section section-light" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <h2 class="section-title" data-zh="科研项目" data-en="Research Projects">科研项目</h2>
+          <span class="section-en">RESEARCH PROJECTS</span>
+        </div>
+        <p class="section-note" data-zh="「把论文写在祖国大地上，也把项目做在实验室里」" data-en='Research for the real world.'>「把论文写在祖国大地上，也把项目做在实验室里」</p>
+      </div>
+      <div class="project-grid">
+        {{ range .Site.Params.projects }}
+        <div class="project-card">
+          <span class="project-tag" data-zh="{{ .type }}" data-en="{{ .typeEn }}">{{ .type }}</span>
+          <h3 class="project-title" data-zh="{{ .title }}" data-en="{{ .titleEn }}">{{ .title }}</h3>
+          <p class="project-desc" data-zh="{{ .desc }}" data-en="{{ .descEn }}">{{ .desc }}</p>
+          <span class="project-status" data-zh="{{ .status }}" data-en="{{ .statusEn }}">{{ .status }}</span>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <!-- Teaching -->
+  <section class="section section-white" id="teaching">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <h2 class="section-title" data-zh="教学课程" data-en="Teaching">教学课程</h2>
+          <span class="section-en">COURSES</span>
+        </div>
+        <p class="section-note" data-zh="「把复杂讲简单，把有趣带进课堂」" data-en='Making complex things simple and fun.'>「把复杂讲简单，把有趣带进课堂」</p>
+      </div>
+      <div class="course-grid">
+        <div class="course-card">
+          <h3 data-zh="本科课程" data-en="Undergraduate">本科课程</h3>
+          <span class="course-sub" data-zh="UNDERGRADUATE · 面向二三年级" data-en="UNDERGRADUATE · Year 2-3">UNDERGRADUATE · 面向二三年级</span>
+          {{ range .Site.Params.courses.undergraduate }}
+          <div class="course-item">
+            <p class="course-name" data-zh="{{ .name }}" data-en="{{ .nameEn }}">{{ .name }}</p>
+            <p class="course-desc" data-zh="{{ .desc }}" data-en="{{ .descEn }}">{{ .desc }}</p>
+          </div>
+          {{ end }}
+        </div>
+        <div class="course-card">
+          <h3 data-zh="研究生课程" data-en="Graduate">研究生课程</h3>
+          <span class="course-sub" data-zh="GRADUATE · 面向硕士一年级" data-en="GRADUATE · Master Year 1">GRADUATE · 面向硕士一年级</span>
+          {{ range .Site.Params.courses.graduate }}
+          <div class="course-item">
+            <p class="course-name" data-zh="{{ .name }}" data-en="{{ .nameEn }}">{{ .name }}</p>
+            <p class="course-desc" data-zh="{{ .desc }}" data-en="{{ .descEn }}">{{ .desc }}</p>
+          </div>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <h2 class="section-title" data-zh="联系我" data-en="Get in Touch">联系我</h2>
+          <span class="section-en" style="color: #E8C97A;">GET IN TOUCH</span>
+        </div>
+        <p class="section-note" data-zh="「科研是一场长跑，欢迎结伴同行」" data-en='Research is a marathon — welcome to join.'>「科研是一场长跑，欢迎结伴同行」</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="contact-desc" data-zh="科研合作、学术交流、招生咨询，欢迎随时来信。邮件一般 1–2 个工作日内回复；涉及论文合作与代码复现，请附上背景介绍。" data-en="For collaboration, academic exchange, or student recruitment, feel free to reach out.">
+            科研合作、学术交流、招生咨询，欢迎随时来信。邮件一般 1–2 个工作日内回复；涉及论文合作与代码复现，请附上背景介绍。
+          </p>
+          <div class="contact-item">
+            <span class="contact-dot"></span>
+            <span class="contact-text">{{ .Site.Params.email }}</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-dot"></span>
+            <span class="contact-text" data-zh="{{ .Site.Params.institution }}" data-en="{{ .Site.Params.institutionEn }}">{{ .Site.Params.institution }}</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-dot"></span>
+            <span class="contact-text" data-zh="Google Scholar · 被引 2732 · H 指数 24 · 论文自动同步" data-en="Google Scholar · 2732 Citations · H-index 24 · Auto-synced">Google Scholar · 被引 2732 · H 指数 24 · 论文自动同步</span>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3 data-zh="加入课题组" data-en="Join Our Group">加入课题组</h3>
+          <p data-zh="常年招收对图像处理、遥感解译、医学影像 AI 感兴趣的硕士生与本科生科研助手。带上你的好奇心，我们一起把问题拆开、再拼回去。" data-en="We recruit master's and undergraduate research assistants interested in image processing, remote sensing, and medical imaging AI.">
+            常年招收对图像处理、遥感解译、医学影像 AI 感兴趣的硕士生与本科生科研助手。带上你的好奇心，我们一起把问题拆开、再拼回去。
+          </p>
+          <a href="mailto:{{ .Site.Params.email }}" class="btn-gold" data-zh="发邮件聊聊 →" data-en="Send an Email →">发邮件聊聊 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand">{{ .Site.Params.name }} · {{ .Site.Params.nameEn }}</p>
+          <p class="footer-sub" data-zh="{{ .Site.Params.institution }}" data-en="{{ .Site.Params.institutionEn }}">{{ .Site.Params.institution }}</p>
+        </div>
+        <nav class="footer-nav">
+          {{ range .Site.Params.nav }}
+          <a href="{{ .href }}" data-zh="{{ .label }}" data-en="{{ .labelEn }}">{{ .label }}</a>
+          {{ end }}
+        </nav>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p>Copyright 2026 {{ .Site.Params.nameEn }} · <span data-zh="论文数据自动同步自 Google Scholar" data-en="Publications auto-synced from Google Scholar">论文数据自动同步自 Google Scholar</span></p>
+        <p><span data-zh="本页面自动适配中英文 · 最后更新 2026.08" data-en="Auto bilingual · Last updated 2026.08">本页面自动适配中英文 · 最后更新 2026.08</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    let currentLang = 'zh';
+    function toggleLang() {
+      currentLang = currentLang === 'zh' ? 'en' : 'zh';
+      document.getElementById('langLabel').textContent = currentLang === 'zh' ? 'EN' : '中';
+      document.querySelectorAll('[data-zh][data-en]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + currentLang);
+      });
+    }
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+    // Header scroll effect
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('.site-header');
+      if (window.scrollY > 50) header.classList.add('scrolled');
+      else header.classList.remove('scrolled');
+    });
+  </script>
+</body>
+</html>

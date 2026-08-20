@@ -1,0 +1,289 @@
+baseURL: 'https://xiaofeiyang.github.io'
+languageCode: 'zh-CN'
+title: '杨小飞 · Xiaofei Yang'
+
+params:
+  name: '杨小飞'
+  nameEn: 'Xiaofei Yang'
+  title: '副教授'
+  titleEn: 'Associate Professor'
+  institution: '广州大学 · 电子与通信工程学院'
+  institutionEn: 'Guangzhou University · School of Electronic and Communication Engineering'
+  email: 'xiaofeiyang@gzhu.edu.cn'
+  avatar: '/images/avatar.png'
+  # 真实 Google Scholar 主页（自动同步数据源）
+  googleScholar: 'https://scholar.google.com/citations?user=zP4TaoYAAAAJ&hl=zh-CN'
+  # TODO: 把下面的链接换成你的真实 GitHub 主页
+  github: 'https://github.com/xiaofeiyang'
+  description: '人工智能、图像处理、遥感解译、医学影像'
+  descriptionEn: 'AI, Image Processing, Remote Sensing, Medical Imaging'
+
+  # 以下数据实时同步自 Google Scholar（2026-08 抓取）
+  scholarStats:
+    citations: '2732'
+    hIndex: '24'
+    i10Index: '42'
+    papersVisible: '46'
+
+  stats:
+    - label: '发表论文'
+      labelEn: 'Publications'
+      value: '40+'
+    - label: '总被引'
+      labelEn: 'Citations'
+      value: '2732'
+    - label: 'H 指数'
+      labelEn: 'H-index'
+      value: '24'
+    - label: 'i10 指数'
+      labelEn: 'i10-index'
+      value: '42'
+
+  about:
+    text: >
+      我是广州大学电子与通信工程学院的副教授，主要研究方向为人工智能、高光谱遥感图像处理、医学影像分析。
+      在 IEEE TGRS、IEEE TCSVT、Remote Sensing 等国际权威期刊发表论文 40 余篇，
+      Google Scholar 总被引 2732 次，h 指数 24，i10 指数 42。主持国家自然科学基金青年项目、广东省青年拔尖人才计划等项目。
+    textEn: >
+      I am an Associate Professor at the School of Electronic and Communication Engineering, Guangzhou University.
+      My research interests include artificial intelligence, hyperspectral remote sensing image processing, and medical image analysis.
+      I have published over 40 papers in top-tier journals including IEEE TGRS and IEEE TCSVT,
+      with 2732 Google Scholar citations, an h-index of 24, and an i10-index of 42.
+
+  honors:
+    - title: '广东省青年拔尖人才'
+      titleEn: 'Guangdong Youth Talent'
+      year: '2024'
+    - title: 'H 指数 24 · 总被引 2732'
+      titleEn: 'H-index 24 · 2732 Citations'
+      year: 'Google Scholar'
+    - title: '国家自然科学基金青年项目'
+      titleEn: 'NSFC Youth Program'
+      year: '2023'
+    - title: 'IEEE 期刊审稿人'
+      titleEn: 'IEEE Reviewer'
+      year: '2019-now'
+
+  education:
+    - school: '哈尔滨工业大学'
+      schoolEn: 'Harbin Institute of Technology'
+      degree: '博士'
+      degreeEn: 'Ph.D.'
+      major: '信息与通信工程'
+      majorEn: 'Information and Communication Engineering'
+      period: '2015 - 2019'
+    - school: '哈尔滨工业大学'
+      schoolEn: 'Harbin Institute of Technology'
+      degree: '硕士'
+      degreeEn: 'M.S.'
+      major: '信息与通信工程'
+      majorEn: 'Information and Communication Engineering'
+      period: '2013 - 2015'
+    - school: '绥化学院'
+      schoolEn: 'Suihua University'
+      degree: '本科'
+      degreeEn: 'B.S.'
+      major: '电子信息工程'
+      majorEn: 'Electronic Information Engineering'
+      period: '2009 - 2013'
+
+  career:
+    - position: '副教授'
+      positionEn: 'Associate Professor'
+      org: '广州大学'
+      orgEn: 'Guangzhou University'
+      period: '2025 - 至今'
+      periodEn: '2025 - Present'
+    - position: '讲师'
+      positionEn: 'Lecturer'
+      org: '广州大学'
+      orgEn: 'Guangzhou University'
+      period: '2023 - 2025'
+      periodEn: '2023 - 2025'
+    - position: '博士后'
+      positionEn: 'Postdoc'
+      org: '澳门大学'
+      orgEn: 'University of Macau'
+      period: '2020 - 2023'
+      periodEn: '2020 - 2023'
+    - position: '助理研究员'
+      positionEn: 'Research Assistant'
+      org: '鹏城实验室'
+      orgEn: 'Peng Cheng Laboratory'
+      period: '2019 - 2020'
+      periodEn: '2019 - 2020'
+
+  researchAreas:
+    - title: '高光谱图像处理'
+      titleEn: 'Hyperspectral Image Processing'
+      icon: 'spectrum'
+      desc: '给地球拍「光谱 CT」，让每一束光都讲述地物的故事。'
+      descEn: 'Hyperspectral imaging captures hundreds of spectral bands to reveal what the naked eye cannot see.'
+      tags: ['TGRS', 'TCSVT', 'Transformer']
+    - title: '遥感智能解译'
+      titleEn: 'Remote Sensing Intelligence'
+      icon: 'satellite'
+      desc: '教卫星看懂地面——道路检测、云检测、变化分析，一个都不能少。'
+      descEn: 'Teaching satellites to understand the ground — road, cloud detection and more.'
+      tags: ['Road Detection', 'Cloud Detection']
+    - title: '交通流预测'
+      titleEn: 'Traffic Flow Prediction'
+      icon: 'network'
+      desc: '用图卷积捕捉路网的「心跳」，提前预判城市的拥堵与畅通。'
+      descEn: 'Graph convolution captures the rhythm of road networks to predict traffic flow.'
+      tags: ['GCN', 'LSTM', 'ESWA']
+    - title: '网络架构设计'
+      titleEn: 'Network Architecture'
+      icon: 'brain'
+      desc: '让注意力与记忆高效协作，设计更轻、更快、更准的神经网络。'
+      descEn: 'Designing lightweight and efficient neural networks with attention and memory mechanisms.'
+      tags: ['Transformer', 'Quaternion']
+
+  # 论文数据同步自 Google Scholar（zP4TaoYAAAAJ），citations 为实时被引数
+  journalPapers:
+    - title: 'Hyperspectral Image Classification With Deep Learning Models'
+      authors: 'X. Yang, Y. Ye, X. Li, R.Y.K. Lau, X. Zhang, X. Huang'
+      journal: 'IEEE Transactions on Geoscience and Remote Sensing'
+      year: '2018'
+      citations: '675'
+      highlight: true
+    - title: 'Hyperspectral Image Transformer Classification Networks'
+      authors: 'X. Yang, W. Cao, Y. Lu, Y. Zhou'
+      journal: 'IEEE Transactions on Geoscience and Remote Sensing'
+      year: '2022'
+      citations: '392'
+      highlight: true
+    - title: 'Road Detection and Centerline Extraction via Deep Recurrent Convolutional Neural Network U-Net'
+      authors: 'X. Yang, X. Li, Y. Ye, R.Y.K. Lau, X. Zhang, X. Huang'
+      journal: 'IEEE Transactions on Geoscience and Remote Sensing'
+      year: '2019'
+      citations: '269'
+      highlight: true
+    - title: 'Synergistic 2D/3D Convolutional Neural Network for Hyperspectral Image Classification'
+      authors: 'X. Yang, X. Zhang, Y. Ye, R.Y.K. Lau, S. Lu, X. Li, X. Huang'
+      journal: 'Remote Sensing'
+      year: '2020'
+      citations: '88'
+      highlight: false
+    - title: 'GCDB-UNet: A Novel Robust Cloud Detection Approach for Remote Sensing Images'
+      authors: 'X. Li, X. Yang, X. Li, S. Lu, Y. Ye, Y. Ban'
+      journal: 'Knowledge-Based Systems'
+      year: '2022'
+      citations: '81'
+      highlight: false
+    - title: 'QTN: Quaternion Transformer Network for Hyperspectral Image Classification'
+      authors: 'X. Yang, W. Cao, Y. Lu, Y. Zhou'
+      journal: 'IEEE Transactions on Circuits and Systems for Video Technology'
+      year: '2023'
+      citations: '78'
+      highlight: false
+
+  conferencePapers:
+    - title: 'Road Detection via Deep Residual Dense U-Net'
+      authors: 'X. Yang, X. Li, Y. Ye, X. Zhang, H. Zhang, X. Huang, B. Zhang'
+      conference: 'IJCNN 2019 (International Joint Conference on Neural Networks)'
+      year: '2019'
+      citations: '39'
+      highlight: true
+    - title: 'Deepbot: A Deep Neural Network Based Approach for Detecting Twitter Bots'
+      authors: 'L. Luo, X. Zhang, X. Yang, W. Yang'
+      conference: 'IOP Conference Series: Materials Science and Engineering'
+      year: '2020'
+      citations: '33'
+      highlight: false
+
+  projects:
+    - title: '国家自然科学基金青年项目'
+      titleEn: 'NSFC Youth Science Fund'
+      type: '国家级项目 · 主持'
+      typeEn: 'National Project · PI'
+      desc: '面向高光谱遥感图像的智能解译研究——让卫星「看一眼」地面，就知道种了什么、发生了什么。'
+      descEn: 'Intelligent interpretation of hyperspectral remote sensing images.'
+      status: '在研'
+      statusEn: 'Ongoing'
+    - title: '广东省青年拔尖人才计划'
+      titleEn: 'Guangdong Youth Talent Program'
+      type: '省级人才计划 · 主持'
+      typeEn: 'Provincial Talent · PI'
+      desc: '围绕人工智能与图像处理开展前沿探索，为遥感影像装上「最强大脑」。'
+      descEn: 'Frontier exploration in AI and image processing for remote sensing.'
+      status: '在研'
+      statusEn: 'Ongoing'
+    - title: '澳门大学合作研究'
+      titleEn: 'University of Macau Collaboration'
+      type: '国际合作 · 参与'
+      typeEn: 'International Collaboration'
+      desc: '博士后期间参与高光谱图像分析与模式识别研究，与澳门大学智慧城市实验室深度协作。'
+      descEn: 'Postdoc collaboration on hyperspectral analysis at University of Macau.'
+      status: '已完成'
+      statusEn: 'Completed'
+    - title: '欢迎加入课题组'
+      titleEn: 'Join Our Group'
+      type: '招生与合作 · 长期有效'
+      typeEn: 'Recruitment · Open'
+      desc: '对人工智能、遥感解译、医学影像 AI 感兴趣的同学，欢迎来信聊聊——一起做有趣又有用的研究。'
+      descEn: 'We welcome students interested in AI, remote sensing, and medical imaging.'
+      status: '进行中'
+      statusEn: 'Open'
+
+  courses:
+    undergraduate:
+      - name: '数字电子技术'
+        nameEn: 'Digital Electronics'
+        desc: '从门电路到 CPU——拆开芯片，看逻辑是如何「跳舞」的。'
+        descEn: 'From logic gates to CPU architecture.'
+      - name: '计算机网络'
+        nameEn: 'Computer Networks'
+        desc: '数据包如何在互联网上「漂流」？从物理层到应用层，一节课讲明白一层。'
+        descEn: 'How data packets travel across the internet.'
+      - name: '数字图像处理'
+        nameEn: 'Digital Image Processing'
+        desc: '一张照片等于一个矩阵——像素的加减乘除，能变出美颜与超分。'
+        descEn: 'An image is a matrix — pixels can do magic.'
+    graduate:
+      - name: '现代信号处理'
+        nameEn: 'Modern Signal Processing'
+        desc: '与噪声搏斗的数学艺术：从傅里叶到小波，把信号里藏的秘密一一逼问出来。'
+        descEn: 'The mathematical art of fighting noise: Fourier to wavelets.'
+      - name: '最优化理论'
+        nameEn: 'Optimization Theory'
+        desc: '梯度下降的人生哲学：只要方向对，步子小一点也没关系。'
+        descEn: 'The philosophy of gradient descent.'
+      - name: '机器学习'
+        nameEn: 'Machine Learning'
+        desc: '让模型自己找规律——但找到的规律，由你负责解释。'
+        descEn: 'Let models find patterns — but you explain them.'
+
+  nav:
+    - label: '关于'
+      labelEn: 'About'
+      href: '#about'
+    - label: '研究方向'
+      labelEn: 'Research'
+      href: '#research'
+    - label: '论文发表'
+      labelEn: 'Publications'
+      href: '#publications'
+    - label: '科研项目'
+      labelEn: 'Projects'
+      href: '#projects'
+    - label: '教学课程'
+      labelEn: 'Teaching'
+      href: '#teaching'
+    - label: '联系'
+      labelEn: 'Contact'
+      href: '#contact'
+
+outputs:
+  home:
+    - HTML
+  page:
+    - HTML
+
+disableKinds:
+  - taxonomy
+  - term
+  - RSS
+  - sitemap
+  - robotsTXT
+  - '404'
