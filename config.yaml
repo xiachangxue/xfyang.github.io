@@ -9,7 +9,7 @@ params:
   titleEn: 'Associate Professor'
   institution: '广州大学 · 电子与通信工程学院'
   institutionEn: 'Guangzhou University · School of Electronic and Communication Engineering'
-  email: 'xiaofeiyang@gzhu.edu.cn'
+  email: 'xiaofei.hitsz@gmail.com'
   avatar: '/images/avatar.png'
   # 真实 Google Scholar 主页（自动同步数据源）
   googleScholar: 'https://scholar.google.com/citations?user=zP4TaoYAAAAJ&hl=zh-CN'
