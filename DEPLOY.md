@@ -3,7 +3,7 @@
 ## 1. 创建 GitHub 仓库
 
 1. 登录 [GitHub](https://github.com)，点击右上角 **+ → New repository**
-2. 仓库名填：`xfygzhu.github.io`
+2. 仓库名填：`xfyang.github.io`
 3. 选择 **Public**，点击 **Create repository**
 
 ## 2. 推送代码到仓库
@@ -17,7 +17,7 @@ cd "C:\Users\yangf\WorkBuddy\2026-08-20-16-04-47\my-academic-site"
 git branch -M main
 
 # 添加远程仓库（会弹窗让你登录 GitHub 授权）
-git remote add origin https://github.com/xfygzhu/xfygzhu.github.io.git
+git remote add origin https://github.com/xiachangxue/xfyang.github.io.git
 
 # 推送代码
 git push -u origin main
@@ -27,7 +27,7 @@ git push -u origin main
 
 ## 3. 启用 GitHub Pages
 
-1. 打开你的仓库页面：`https://github.com/xfygzhu/xfygzhu.github.io`
+1. 打开你的仓库页面：`https://github.com/xiachangxue/xfyang.github.io`
 2. 点击 **Settings → Pages**
 3. 在 **Build and deployment** 区域：
    - **Source** 选择 **GitHub Actions**
@@ -38,7 +38,7 @@ git push -u origin main
 等待 1–3 分钟后，访问：
 
 ```
-https://xfygzhu.github.io
+https://xfyang.github.io
 ```
 
 ## 5. 后续更新
@@ -61,7 +61,7 @@ GitHub Actions 会自动重新构建并部署。
 如果你不习惯命令行，可以下载 [GitHub Desktop](https://desktop.github.com)：
 1. 打开 GitHub Desktop → **File → Add local repository**
 2. 选择 `my-academic-site` 文件夹
-3. 点击 **Publish repository** → 确认仓库名 `xfygzhu.github.io` → **Publish**
+3. 点击 **Publish repository** → 确认仓库名 `xfyang.github.io` → **Publish**
 4. 然后按上面第 3 步启用 GitHub Pages 即可。
 
 ## 备用：使用 SSH 推送（避免每次输入密码）
@@ -69,7 +69,7 @@ GitHub Actions 会自动重新构建并部署。
 如果你已配置 GitHub SSH 密钥，可以把 remote 改为 SSH 地址：
 
 ```bash
-git remote add origin git@github.com:xfygzhu/xfygzhu.github.io.git
+git remote add origin git@github.com:xfygzhu/xfyang.github.io.git
 git push -u origin main
 ```
 
